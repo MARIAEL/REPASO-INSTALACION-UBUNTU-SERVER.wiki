@@ -14,10 +14,10 @@ Todo lo que hagamos a continuación será como super usuarios.
 #exit  
 Para volver a ser usuario normal 
 
-#sl -l  
+#ls -l  
 nos muestra lo que contiene un directorio  
 
-#sl -la  
+#ls -la  
 nos muestra también los archivos ocultos del directorio  
 
 #cat  
