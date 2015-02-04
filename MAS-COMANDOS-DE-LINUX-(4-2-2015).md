@@ -1,6 +1,6 @@
 #cp  
 
-#cp -l ARCHIVO-ORIGEN ARCHIVO-DESTINO  
+#cp -l  ARCHIVO-ORIGEN ARCHIVO-DESTINO  
 
 #cp -i  
 
